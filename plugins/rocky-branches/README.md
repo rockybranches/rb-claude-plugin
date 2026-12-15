@@ -4,6 +4,8 @@ Work with your [Rocky Branches](https://app.rockybranches.com) account from Clau
 
 Everything the plugin does is read-only and limited to your own account. It can't upload, change or delete anything on the platform.
 
+What the plugin sends and what the platform keeps is on the [Privacy](https://app.rockybranches.com/privacy) page.
+
 ## What you get
 
 - **An MCP server, `platform`**, at `https://app.rockybranches.com/api/mcp`, with these tools:

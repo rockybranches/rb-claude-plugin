@@ -10,6 +10,7 @@
   "homepage": "https://app.rockybranches.com",
   "repository": "https://github.com/rockybranches/rb-claude-plugin",
   "license": "SEE LICENSE IN LICENSE",
+  "privacyPolicyUrl": "https://app.rockybranches.com/privacy",
   "keywords": [
     "gis",
     "geospatial",
