@@ -1,0 +1,16 @@
+{
+  "name": "rocky-branches",
+  "owner": {
+    "name": "Rocky Branches",
+    "url": "https://rockybranches.com"
+  },
+  "description": "Claude Code plugins for the Rocky Branches platform.",
+  "plugins": [
+    {
+      "name": "rocky-branches",
+      "source": "./plugins/rocky-branches",
+      "description": "Your Rocky Branches datasets, services and skills, and the road-network market area analysis, in Claude Code.",
+      "category": "data"
+    }
+  ]
+}

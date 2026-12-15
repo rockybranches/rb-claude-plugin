@@ -1,0 +1,41 @@
+{
+  "name": "rocky-branches",
+  "displayName": "Rocky Branches",
+  "version": "0.1.2",
+  "description": "Work with your Rocky Branches platform account from Claude Code: your datasets, services and skills, and the road-network market area analysis. Everything is read-only and limited to your own account.",
+  "author": {
+    "name": "Rocky Branches",
+    "url": "https://rockybranches.com"
+  },
+  "homepage": "https://app.rockybranches.com",
+  "repository": "https://github.com/rockybranches/rb-claude-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "gis",
+    "geospatial",
+    "road-network",
+    "market-area",
+    "datasets",
+    "mcp"
+  ],
+  "network": {
+    "hosts": [
+      "app.rockybranches.com"
+    ]
+  },
+  "userConfig": {
+    "api_token": {
+      "type": "string",
+      "title": "Rocky Branches token",
+      "description": "Make one on app.rockybranches.com: Account, then Claude and other AI apps. It starts with rbp_.",
+      "sensitive": true,
+      "required": true
+    },
+    "platform_url": {
+      "type": "string",
+      "title": "Platform address",
+      "description": "Leave this as it is unless Rocky Branches gave you another address.",
+      "default": "https://app.rockybranches.com"
+    }
+  }
+}
