@@ -2,7 +2,7 @@
 
 The Rocky Branches plugin connects Claude Code to your [Rocky Branches](https://app.rockybranches.com) account: your datasets, your services, the platform's skills, and the road-network market area analysis. It is read-only and reaches only your own account.
 
-You need a Rocky Branches account to use it.
+You need a Rocky Branches account to use it. What the plugin sends and what the platform keeps is on the [Privacy](https://app.rockybranches.com/privacy) page.
 
 ## Install
 
