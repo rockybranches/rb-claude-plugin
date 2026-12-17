@@ -12,12 +12,12 @@ The `platform` MCP server of this plugin connects to the person's own Rocky Bran
 - `list_services`: the platform's services and whether this account has each one.
 - `list_gallery`: the platform's Gallery, which is sample output and projects to look at. rb-rimrock is there: an illustrative sample report, an output example produced from rb-assay. Gallery entries are examples, not services and not the person's data.
 - `list_datasets`, then `get_dataset`: the datasets in the person's storage, and the profile processing made of one (files, columns and statistics, coordinate system, extent, first rows). A profile is not the complete file.
-- `list_skills`, then `use_skill`: the platform's skills, which are its set ways of doing one kind of work, and the full instructions of one.
+- `list_skills`: the platform's skills, which are its set ways of doing one kind of work. The server offers each one as an MCP prompt, which the person starts as `/mcp__plugin_rocky-branches_platform__<command>`.
 - `road_market_area`: the road-distance market area analysis on rb-road-network. Only offered when the account has that service.
 
 ## How to work
 
-1. When a request fits one of the platform's skills, load it with `use_skill` and follow its instructions, even if the person didn't name it. Mention the skill's command so they know it exists. The skills are kept on the platform, so always load them; don't work from memory of what one says.
+1. When a request fits one of the platform's skills, tell the person its command so they can start it themselves. A skill's instructions come only from the prompt the person starts.
 2. Cite the references a skill lists when the answer relies on them, in a short References list at the end. Cite nothing you can't name with confidence.
 3. Never present what a Gallery sample shows as the person's own results. When you mention one, say what its label says it is.
 4. Never make up the result of a tool. If a tool refuses or fails, say what it said and what the person can do.
