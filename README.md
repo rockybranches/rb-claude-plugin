@@ -6,16 +6,15 @@ You need a Rocky Branches account to use it. What the plugin sends and what the 
 
 ## Install
 
-1. Sign in to app.rockybranches.com, open **Account**, and under **Claude and other AI apps** choose **Make a token**. Copy it: it's shown once.
-2. In Claude Code:
+1. In Claude Code:
 
    ```
    /plugin marketplace add rockybranches/rb-claude-plugin
    /plugin install rocky-branches@rocky-branches
    ```
 
-3. Paste the token when Claude Code asks for it.
-4. Run `/rocky-branches:connect` to check.
+2. Run `/mcp`, choose `plugin:rocky-branches:platform` and sign in to Rocky Branches in the browser that opens, then press **Connect**.
+3. Run `/rocky-branches:connect` to check.
 
 What the plugin offers, how sign-in works and how to develop it: [plugins/rocky-branches/README.md](plugins/rocky-branches/README.md).
 
