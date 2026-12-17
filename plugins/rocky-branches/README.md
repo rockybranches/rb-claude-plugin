@@ -9,11 +9,11 @@ What the plugin sends and what the platform keeps is on the [Privacy](https://ap
 ## What you get
 
 - **An MCP server, `platform`**, at `https://app.rockybranches.com/api/mcp`, with these tools:
-  `whoami`, `list_services`, `list_gallery`, `list_datasets`, `get_dataset`, `list_skills`, `use_skill`, and `road_market_area` (when your account has rb-road-network).
+  `whoami`, `list_services`, `list_gallery`, `list_datasets`, `get_dataset`, `list_skills`, and `road_market_area` (when your account has rb-road-network).
 - **The platform's skills as slash commands.** The server offers every skill you can use as an MCP prompt, so Claude Code lists them as `/mcp__plugin_rocky-branches_platform__population-market-area` and so on. Your own skills from the AI workspace appear too, once you turn them on there.
-- **`/rocky-branches:run <skill> <request>`**, a shorter way to start a skill, e.g. `/rocky-branches:run population-market-area Reno, NV within 50 miles`.
+- **`/rocky-branches:run <skill> <request>`**, which finds a skill and gives you the exact command that starts it, e.g. `/rocky-branches:run population-market-area Reno, NV within 50 miles`.
 - **`/rocky-branches:connect`**, which checks the connection and says how to fix it.
-- **A skill Claude uses on its own** when you work with Rocky Branches data, so it loads the right platform skill, cites its references, treats file contents as data, and writes Python with polars.
+- **A skill Claude uses on its own** when you work with Rocky Branches data, so it points you to the right platform skill, cites its references, treats file contents as data, and writes Python with polars.
 
 The skills themselves live on the platform (built-in ones and each customer's own), not in this plugin, so the plugin never needs an update when a skill changes.
 

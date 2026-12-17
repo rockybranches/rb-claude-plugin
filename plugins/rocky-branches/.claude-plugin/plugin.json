@@ -1,7 +1,7 @@
 {
   "name": "rocky-branches",
   "displayName": "Rocky Branches",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Work with your Rocky Branches platform account from Claude: your datasets, services and skills, and the road-network market area analysis. You sign in to Rocky Branches the first time; everything is read-only and limited to your own account.",
   "author": {
     "name": "Rocky Branches",
